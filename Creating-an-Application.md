@@ -23,3 +23,5 @@ Speaking of, here's an example Info.json to get you started.
 ```
 
 The system offers some libraries in /System/Libraries/Darwin, and may have what you need to get you started.
+
+To test your app after it's done, you can use `open <your app name, no path needed. e.g. open Boot.app>` to launch your app.
